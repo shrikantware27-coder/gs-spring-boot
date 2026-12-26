@@ -381,3 +381,8 @@ The following guides may also be helpful:
 * https://spring.io/guides/gs/serving-web-content/[Serving Web Content with Spring MVC]
 
 include::https://raw.githubusercontent.com/spring-guides/getting-started-macros/main/footer.adoc[]
+== My Git Learning Journey
+
+* Created my second Git practice repository.
+* Created my first feature branch.
+* Practising Git branching, commits and pull requests.
